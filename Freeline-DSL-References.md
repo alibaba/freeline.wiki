@@ -8,6 +8,8 @@
 |extraResourceDependencyPaths| The extra resources dependency paths which would be added to the aapt options. | 
 |excludeResourceDependencyPaths| The resources dependency paths which would be removed from the aapt options. |
 |excludeHackClasses| The classes which would skip the freeline class-inject process. |
+|packageName | **Added in 0.5.5**, specify your package name. |
+|launcher | **Added in 0.5.5**, specify your application launcher. |
 
 ## Property details
 #### boolean hack
@@ -30,3 +32,9 @@ The resources dependency paths which would be removed from the aapt options, the
 
 #### excludeHackClasses
 The classes which would skip the freeline class-inject process, the default value is the class which has a parent class 'android/app/Application'.
+
+#### packageName
+Specify your package name for your application, the default value is the applicationId in the build.gradle.
+
+#### launcher
+Specify your application launcher for your application.
