@@ -10,6 +10,8 @@
 |excludeHackClasses| The classes which would skip the freeline class-inject process. |
 |packageName | **Added in 0.5.5**, specify your package name. |
 |launcher | **Added in 0.5.5**, specify your application launcher. |
+|applicationProxy | **Added in 0.7.0**, the switch for application proxy. |
+|autoDependency | **Added in 0.7.0**, the switch for automatically adding freeline runtime dependencies. |
 
 ## Property details
 #### boolean hack
@@ -38,3 +40,9 @@ Specify your package name for your application, the default value is the applica
 
 #### launcher
 Specify your application launcher for your application.
+
+#### applicationProxy
+The switch for application proxy, the default value is true.
+
+#### autoDependency
+The switch for automatically adding freeline runtime dependencies, the default value is true.
